@@ -1,0 +1,7 @@
+interface:
+  display_name: "IBM Carbon GSC Design"
+  short_description: "严格约束无人机地面站遵循 Carbon 工业控制台规范"
+  default_prompt: "Use $ibm-carbon-gsc-design to design, implement, or review a UAV ground control station UI with strict IBM Carbon v11, aerospace-console safety logic, and zero consumer-style drift."
+
+policy:
+  allow_implicit_invocation: true
