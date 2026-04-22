@@ -1,4 +1,4 @@
-# IBM Carbon GSC Design Skill
+# IBM Carbon GCS Design Skill
 
 面向 Codex/Agent 的专业 Skill，用于把无人机地面站（GCS）界面设计和实现严格约束在 IBM Carbon Design System v11 与工业级、航空航天级控制台逻辑之内。
 
@@ -28,8 +28,8 @@
 把仓库克隆到 Codex 技能目录，例如：
 
 ```bash
-git clone https://github.com/GrooveWJH/ibm-carbon-gsc-design-skill.git \
-  "${CODEX_HOME:-$HOME/.codex}/skills/ibm-carbon-gsc-design"
+git clone https://github.com/GrooveWJH/ibm-carbon-gcs-design-skill.git \
+  "${CODEX_HOME:-$HOME/.codex}/skills/ibm-carbon-gcs-design"
 ```
 
 如果本地已经有目录，也可以直接把仓库内容同步到现有 Skill 目录。
@@ -39,13 +39,13 @@ git clone https://github.com/GrooveWJH/ibm-carbon-gsc-design-skill.git \
 在任务中显式调用：
 
 ```text
-Use $ibm-carbon-gsc-design to design, implement, or review a UAV ground control station UI with strict IBM Carbon v11, aerospace-console safety logic, and zero consumer-style drift.
+Use $ibm-carbon-gcs-design to design, implement, or review a UAV ground control station UI with strict IBM Carbon v11, aerospace-console safety logic, and zero consumer-style drift.
 ```
 
 ## 目录结构
 
 ```text
-ibm-carbon-gsc-design/
+ibm-carbon-gcs-design/
 ├── SKILL.md
 ├── agents/
 │   └── openai.yaml

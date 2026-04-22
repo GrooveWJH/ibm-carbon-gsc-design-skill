@@ -1,9 +1,9 @@
 ---
-name: ibm-carbon-gsc-design
+name: ibm-carbon-gcs-design
 description: 严格约束 UAV ground control station 的 IBM Carbon Design System v11 风格、工业控制台布局、状态建模、通知策略和安全交互。Use when Codex needs to 生成或重构桌面级 GCS UI 代码、设计主控台信息架构、评审设计稿/截图/PR、实现遥测面板/任务规划/参数配置/OTA 升级/告警流程，或判断某个方案是否偏离 Carbon 与航空航天级控制台规范。
 ---
 
-# IBM Carbon GSC Design
+# IBM Carbon GCS Design
 
 Treat Carbon as mandatory operating law, not loose inspiration.
 
